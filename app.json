@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "ARGON 2027",
+    "slug": "argon-2027",
+    "scheme": "argon2027",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/argon-icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#ffffff"
+    },
+    "android": {
+      "package": "com.dee_josh.ARGONstarter",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/argon-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/argon-icon.png"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "aa0f487d-97fe-4a21-9952-0d40b3fa5e20"
+      }
+    }
+  }
+}
